@@ -1,6 +1,6 @@
 ---
 title: "Fotografías para muestra: Escuela del Jacarandá"
 grupos: [eventos]
-order: 8
+order: 9
 mobileLimit: 5
 ---
